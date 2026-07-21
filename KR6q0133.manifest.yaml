@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0133_000.yaml, hash: 'sha256:d77cd44599540dde7d026c489fd9cde1dfc278e1d12a7276f23571ca7a10a9ff'}
+  - {seq: 0, filename: KR6q0133_000.yaml, hash: 'sha256:7a3da90334358472b38475bdc2723e1ee8138b1541c4187faf7eed66e8a40e3a'}
   - {seq: 1, filename: KR6q0133_001.yaml, hash: 'sha256:9cd2920e6c5d62830be992c60587f988ecc5c3f45b7bb72e55acd4184b46b40d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0133_000.markers.yaml, hash: 'sha256:ebb810692fb82da5c35859033e3383d0f0f28c78ca603259a43dd3d15727dcc9'}
+  - {seq: 0, role: markers, filename: assets/KR6q0133_000.markers.yaml, hash: 'sha256:b1c12dfe2a439c7b1ec09982aae172ff3d8557a2c5de39933f2f776899202ed1'}
   - {seq: 1, role: markers, filename: assets/KR6q0133_001.markers.yaml, hash: 'sha256:c84026af8f40c422c581a734bada0c4988eebd912913195b11d3e76c0b4845fd'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0133_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1241-A 蘇州靈岩妙空佛海和尚註證道歌序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0133_X_000-mulu-2
     span:
-    - front
+    - body
     - 442
     - 442
   label: No. 1241-B 靈岩妙空和尚註證道歌
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0133_X_000-mulu-3
     span:
-    - front
+    - body
     - 549
     - 549
   label: No. 1241-C 舒州梵天琪和尚註證道謌(并)序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0133_X_000-mulu-4
     span:
-    - front
+    - body
     - 787
     - 787
   label: 證道歌註
@@ -117,7 +117,7 @@ table_of_contents:
   label: 註中
   type: mulu
   level: 1
-hash: sha256:245067188a89e40388f83fdd8854b50b640b8455f341b04fb82feaffe6601166
+hash: sha256:1c74b626fba16eb7a6426c67bc5bdad1bf8707b6216e5e3fca27e1169070e885
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
